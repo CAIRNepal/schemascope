@@ -4505,5 +4505,62 @@
    "retrievedAt": "2026-10-25T21:34:45Z",
    "note": "Curated entry copied from NeuroSchema, the neuroscience-specific sister catalog."
   }
+ },
+ {
+  "publications": [],
+  "usedBy": [],
+  "tags": [
+   "web crawlers",
+   "AI agents",
+   "bot verification",
+   "web security"
+  ],
+  "id": "open-bot-ontology",
+  "name": "Open Bot Ontology",
+  "category": "privacy",
+  "kind": "ontology",
+  "description": "An OWL 2 DL ontology of 403 web crawlers, AI agents, and HTTP tools. It records their operators, request triggers, User-Agent patterns, and published verification methods. Stable agent IRIs support references from other graphs, and match priority preserves the ordering of the companion JSON registry.",
+  "homepage": "https://github.com/WebDecoy/open-bot-ontology",
+  "repository": "https://github.com/WebDecoy/open-bot-ontology",
+  "download": "https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl",
+  "formats": [
+   "OWL",
+   "RDF/XML",
+   "Turtle",
+   "JSON"
+  ],
+  "maintainer": "WebDecoy",
+  "license": "CC BY 4.0",
+  "status": "active",
+  "provenance": {
+   "source": "curated",
+   "curatedAt": "2026-11-28T16:38:23Z",
+   "curatedBy": "submission #10",
+   "note": "Submitted through schemascope.org/submit.",
+   "overrides": {
+    "name": "Open Bot Ontology",
+    "category": "privacy",
+    "kind": "ontology",
+    "description": "An OWL 2 DL ontology of 403 web crawlers, AI agents, and HTTP tools. It records their operators, request triggers, User-Agent patterns, and published verification methods. Stable agent IRIs support references from other graphs, and match priority preserves the ordering of the companion JSON registry.",
+    "homepage": "https://github.com/WebDecoy/open-bot-ontology",
+    "repository": "https://github.com/WebDecoy/open-bot-ontology",
+    "download": "https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl",
+    "formats": [
+     "OWL",
+     "RDF/XML",
+     "Turtle",
+     "JSON"
+    ],
+    "maintainer": "WebDecoy",
+    "license": "CC BY 4.0",
+    "tags": [
+     "web crawlers",
+     "AI agents",
+     "bot verification",
+     "web security"
+    ],
+    "status": "active"
+   }
+  }
  }
 ]
