@@ -147331,5 +147331,45 @@
     "tags": "Bioregistry"
    }
   }
+ },
+ {
+  "publications": [],
+  "usedBy": [],
+  "tags": [
+   "astronomy",
+   "astrophysics",
+   "citizen science",
+   "amateur astronomy",
+   "observing networks",
+   "astronomical instruments",
+   "dark sky protection",
+   "knowledge graphs",
+   "semantic interoperability",
+   "multilingual"
+  ],
+  "id": "oake",
+  "acronym": "OAKE",
+  "name": "Ontology for the Astronomical Knowledge Ecosystem",
+  "category": "physical",
+  "kind": "ontology",
+  "description": "OAKE is a lightweight, modular and reuse-first ontology designed to connect the worldwide astronomy ecosystem. It provides a shared semantic foundation for describing and interlinking actors, organisations, observing networks, infrastructures, instruments, activities, observations and dark sky protection initiatives. It supports semantic interoperability, knowledge graph federation, provenance and temporal traceability across professional, amateur and participatory astronomy.",
+  "formats": [
+   "OWL",
+   "RDF/XML",
+   "Turtle",
+   "JSON-LD"
+  ],
+  "species": [],
+  "maintainer": "Steven Piel (Astrosemantics)",
+  "license": "CC BY 4.0",
+  "homepage": "https://astrosemantics.github.io/oake/",
+  "repository": "https://github.com/astrosemantics/oake",
+  "download": "https://github.com/astrosemantics/oake/releases/latest/download/oake.ttl",
+  "provenance": {
+   "source": "curated",
+   "curatedAt": "2026-12-17T10:00:49Z",
+   "curatedBy": "submission #13",
+   "note": "Submitted through schemascope.org/submit."
+  }
  }
 ]
